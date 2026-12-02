@@ -7,7 +7,7 @@ and stakeholders appropriately represent us across media.
 
 ## Logo
 
-The logo has two parts: "Joyful" in a blue script crossing "Math" in dark serif capitals. Underneath sits a hard-edged shadow in the sun tint color, with alternate color schemes for use in dark modes:
+The logo has two parts: "Joyful" in a blue script crossing "Math" in dark serif capitals. Underneath sits a hard-edged shadow in the sun tint color, with an alternate color scheme for use in dark mode:
 
 | Version | File | Use on |
 | --- | --- | --- |
