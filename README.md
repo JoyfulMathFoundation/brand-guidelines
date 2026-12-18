@@ -20,7 +20,7 @@ The logo has two parts: "Joyful" in a blue script crossing "Math" in dark serif 
 
 A square [icon.svg](assets/icon.svg) featuring the script J and serif M interlocked is also available:
 
-![large square icon](assets/icon-bg-w.png)
+![large square icon](assets/icon-bg-w-512.png)
 
 All these assets, including prerastered PNG files, are available in [/assets](/assets).
 
